@@ -1,0 +1,7 @@
+<suite name = "Playwright">
+<test name = "BasicTests">
+<classes>
+<class name="tests.MyTest"></class>
+</classes>
+</test>
+</suite>
